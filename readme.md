@@ -51,7 +51,6 @@ python run.py --config config/short-term/ETTh1.yaml
 
 ## 🙏 Acknowledgements
 
-We would like to express our gratitude to [TSLib](https://github.com/thuml/Time-Series-Library) for their open-source contributions.
 
 ## 📑 Citation
 
