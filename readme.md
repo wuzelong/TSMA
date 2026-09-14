@@ -31,14 +31,14 @@ Please download and extract the necessary data into the `./dataset` directory.
 Once the environment is set up and the datasets are ready, you can start the training process by running:
 
 ```
-python run.py --config config/short-term/ETTh1.yaml
+python run.py --config config/long-term/ETTh1.yaml
 ```
 
 ## 🎯 Quick Reproduction
 
 To quickly reproduce the results without training, [download](https://drive.google.com/file/d/1tgjSUiwq9IGXsiNQVxPBbR27pSbmjg4E/view?usp=sharing) and place the checkpoints in the `./checkpoints` directory.
 
-Then, update the config file (e.g., `config/short-term/ETTh1.yaml`):
+Then, update the config file (e.g., `config/long-term/ETTh1.yaml`):
 
 - Set `is_training` to `0`
 - Uncomment `test_dir`
@@ -46,7 +46,7 @@ Then, update the config file (e.g., `config/short-term/ETTh1.yaml`):
 Then, run the script:
 
 ```
-python run.py --config config/short-term/ETTh1.yaml
+python run.py --config config/long-term/ETTh1.yaml
 ```
 
 ## 🙏 Acknowledgements
